@@ -1,4 +1,4 @@
-# INDEX
+# PRODUCT INDEX
 
 ######  Route : 
 > (base_url)/products
