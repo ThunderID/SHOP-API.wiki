@@ -7,7 +7,7 @@
 3. Response => status, data(check below), message(if any).
 
 ###### Response : 
->{
+> {
 	"data":{
 		"token":{
 					"access_token":"vjEZfj8YYvZv7cnACd9ybQcj2qN2GcXojC3Sn6Oy",
