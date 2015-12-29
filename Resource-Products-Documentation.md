@@ -9,7 +9,7 @@
 3. Response => status, data(check below), message(if any).
 
 ######  Response Data : 
->array:3 [▼
+array:3 [▼
   0 => array:21 [▼
     "id" => "1"
     "name" => "Hem Batik Agni"
