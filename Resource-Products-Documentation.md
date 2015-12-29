@@ -169,7 +169,7 @@
     ]
 
 
-# PRODUCT STORE
+# PRODUCT DETAIL
 
 ######  Route : 
 > (base_url)/product/{id}
