@@ -4,4 +4,4 @@ Welcome to the SHOP-API Routes Documentation!
 ### [Oauth Login](https://github.com/ThunderID/SHOP-API/wiki/Authorization-Documentation) 
 
 # RESOURCE
-### [Products](https://github.com/ThunderID/SHOP-API/wiki/ROUTES-DOCUMENTATION) 
+### [Products](https://github.com/ThunderID/SHOP-API/wiki/Resource-Products-Documentation) 
