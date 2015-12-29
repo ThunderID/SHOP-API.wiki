@@ -65,7 +65,7 @@
 3. Response => status, data(return parameter), message(if any).
 
 ######  Parameter Data : 
->    array:26 [▼
+>     array:26 [▼
       "id" => "1"
       "name" => "Hem Batik Agni"
       "upc" => "25640213"
@@ -167,4 +167,3 @@
         ]
       ]
     ]
-
