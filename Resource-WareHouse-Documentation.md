@@ -66,43 +66,42 @@
 3. Response => status, data(check below), message(if any).
 
 ######  Response Data : 
-array:2 [▼
-  0 => array:13 [▼
-    "id" => "5"
-    "product_id" => "2"
-    "sku" => "13467902"
-    "size" => "15.5"
-    "created_at" => "2015-12-04 08:38:34"
-    "updated_at" => "2015-12-04 08:38:34"
-    "deleted_at" => null
-    "current_stock" => "26"
-    "on_hold_stock" => "0"
-    "inventory_stock" => "26"
-    "reserved_stock" => "0"
-    "packed_stock" => "0"
-    "product" => array:20 [▼
-      "id" => "2"
-      "name" => "Hem Batik Avani"
-      "upc" => "2561348"
-      "slug" => "hem-batik-avani"
-      "description" => "{"description":"<p>Hem lengan pendek dengan motif Avani<\/p>","fit":"<p>"
-      "created_at" => "2015-12-04 08:36:23"
-      "updated_at" => "2015-12-04 08:36:23"
+  array:2 [▼
+    0 => array:13 [▼
+      "id" => "5"
+      "product_id" => "2"
+      "sku" => "13467902"
+      "size" => "15.5"
+      "created_at" => "2015-12-04 08:38:34"
+      "updated_at" => "2015-12-04 08:38:34"
       "deleted_at" => null
-      "current_stock" => "118"
-      "on_hold_stock" => "1"
-      "inventory_stock" => "121"
-      "reserved_stock" => "2"
+      "current_stock" => "26"
+      "on_hold_stock" => "0"
+      "inventory_stock" => "26"
+      "reserved_stock" => "0"
       "packed_stock" => "0"
-      "price" => null
-      "promo_price" => null
-      "thumbnail" => null
-      "image_xs" => null
-      "image_sm" => null
-      "image_md" => null
-      "image_lg" => null
+      "product" => array:20 [▼
+        "id" => "2"
+        "name" => "Hem Batik Avani"
+        "upc" => "2561348"
+        "slug" => "hem-batik-avani"
+        "description" => "{"description":"<p>Hem lengan pendek dengan motif Avani<\/p>","fit":"<p>"
+        "created_at" => "2015-12-04 08:36:23"
+        "updated_at" => "2015-12-04 08:36:23"
+        "deleted_at" => null
+        "current_stock" => "118"
+        "on_hold_stock" => "1"
+        "inventory_stock" => "121"
+        "reserved_stock" => "2"
+        "packed_stock" => "0"
+        "price" => null
+        "promo_price" => null
+        "thumbnail" => null
+        "image_xs" => null
+        "image_sm" => null
+        "image_md" => null
+        "image_lg" => null
+      ]
     ]
+    1 => array:13 [▶]
   ]
-  1 => array:13 [▶]
-]
-
