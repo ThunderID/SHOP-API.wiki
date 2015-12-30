@@ -9,7 +9,6 @@
 3. Searchable => (check below)
 4. Response => status, data(check below), message(if any).
 
-
 ######  Parameter Data : 
 > {
     "access_token": "qx2rjNA4Fm6O4yFDIrQaakO3DkLoDx8jQ71Aznad",
