@@ -21,7 +21,7 @@
 * Labelname
 
 ######  Response Data : 
->     array:3 [▼
+   array:3 [▼
       0 => array:21 [▼
         "id" => "1"
         "name" => "Hem Batik Agni"
@@ -77,7 +77,7 @@
 3. Response => status, data(return parameter), message(if any).
 
 ######  Parameter Data : 
->     array:26 [▼
+    array:26 [▼
       "id" => "1"
       "name" => "Hem Batik Agni"
       "upc" => "25640213"
@@ -192,7 +192,7 @@
 3. Response => status, data(return parameter), message(if any).
 
 ######  Parameter Data : 
->     array:26 [▼
+    array:26 [▼
       "id" => "1"
       "name" => "Hem Batik Agni"
       "upc" => "25640213"
