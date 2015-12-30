@@ -96,7 +96,7 @@
 	  ]
 	]
 
-# PRODUCT DETAIL
+# CLUSTER DETAIL
 
 ######  Route : 
 > (base_url)/cluster/{id}
