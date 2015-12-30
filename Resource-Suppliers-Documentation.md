@@ -72,7 +72,7 @@
 	]
 
 
-# CLUSTER DELETE
+# SUPPLIER DELETE
 
 ######  Route : 
 > (base_url)/supplier/delete/{id}
