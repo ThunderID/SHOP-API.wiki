@@ -5,3 +5,4 @@ Welcome to the SHOP-API Routes Documentation!
 
 # RESOURCE
 ### [Products](https://github.com/ThunderID/SHOP-API/wiki/Resource-Products-Documentation) 
+### [Warehouse](https://github.com/ThunderID/SHOP-API/wiki/Resource-WareHouse-Documentation) 
