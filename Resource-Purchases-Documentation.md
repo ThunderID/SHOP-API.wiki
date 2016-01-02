@@ -208,14 +208,3 @@
 	    ]
 	  ]
 	]
-
-
-# PURCHASE DELETE
-
-######  Route : 
-> (base_url)/purchase/delete/{id}
-
-######  Description : 
-1. Method  => DELETE
-2. Parameter => (check below)
-3. Response => status, data(detail), message(if any).
