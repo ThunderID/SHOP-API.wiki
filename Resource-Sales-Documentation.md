@@ -1,4 +1,4 @@
-# PURCHASE INDEX
+# SALE INDEX
 
 ######  Route : 
 > (base_url)/sales
