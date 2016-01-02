@@ -22,7 +22,7 @@
 
 ######  Response Data : 
 	array:9 [▼
-	  0 => array:18 [▼
+	  0 => array:16 [▼
 	    "id" => "1"
 	    "user_id" => "0"
 	    "supplier_id" => "2"
@@ -38,18 +38,6 @@
 	    "deleted_at" => null
 	    "amount" => "1743000"
 	    "status" => "delivered"
-	    "transactionlogs" => array:1 [▼
-	      0 => array:8 [▼
-	        "id" => "1"
-	        "transaction_id" => "1"
-	        "status" => "delivered"
-	        "changed_at" => "2015-12-04 02:53:27"
-	        "created_at" => "2015-12-03 19:53:27"
-	        "updated_at" => "2015-12-03 19:53:27"
-	        "deleted_at" => null
-	        "notes" => ""
-	      ]
-	    ]
 	    "supplier" => array:5 [▼
 	      "id" => "2"
 	      "name" => "Balin Tailor"
@@ -57,32 +45,16 @@
 	      "updated_at" => "2015-12-03 19:52:22"
 	      "deleted_at" => null
 	    ]
-	    "transactiondetails" => array:1 [▼
-	      0 => array:10 [▼
-	        "id" => "1"
-	        "transaction_id" => "1"
-	        "varian_id" => "1"
-	        "quantity" => "7"
-	        "price" => "249000"
-	        "discount" => "0"
-	        "created_at" => "2015-12-03 19:53:27"
-	        "updated_at" => "2015-12-03 19:53:27"
-	        "deleted_at" => null
-	        "varian" => null
-	      ]
-	    ]
 	  ]
-	  1 => array:18 [▶]
-	  2 => array:18 [▶]
-	  3 => array:18 [▶]
-	  4 => array:18 [▶]
-	  5 => array:18 [▶]
-	  6 => array:18 [▶]
-	  7 => array:18 [▶]
-	  8 => array:18 [▶]
+	  1 => array:16 [▶]
+	  2 => array:16 [▶]
+	  3 => array:16 [▶]
+	  4 => array:16 [▶]
+	  5 => array:16 [▶]
+	  6 => array:16 [▶]
+	  7 => array:16 [▶]
+	  8 => array:16 [▶]
 	]
-
-
 
 # PURCHASE STORE
 
