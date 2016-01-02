@@ -1,4 +1,4 @@
-# Purchase INDEX
+# PURCHASE INDEX
 
 ######  Route : 
 > (base_url)/purchases
@@ -84,7 +84,7 @@
 
 
 
-# PURCAHSE STORE
+# PURCHASE STORE
 
 ######  Route : 
 > (base_url)/purchase/store
