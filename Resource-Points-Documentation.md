@@ -65,7 +65,7 @@
 	]
 
 
-# CLUSTER STORE
+# POINT STORE
 
 ######  Route : 
 > (base_url)/point/store
