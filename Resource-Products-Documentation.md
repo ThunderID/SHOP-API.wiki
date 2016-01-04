@@ -73,7 +73,7 @@
 
 ######  Description : 
 1. Method  => POST
-2. Parameter => access_token (check below)
+2. Parameter => ['access_token' => 'xxx', 'product' => $array_of_parameter_data]
 3. Response => status, data(return parameter), message(if any).
 
 ######  Parameter Data : 
@@ -188,7 +188,7 @@
 
 ######  Description : 
 1. Method  => GET
-2. Parameter => ['access_token' => 'xxx', 'product' => $array_of_parameter_data]
+2. Parameter => access_token
 3. Response => status, data(return parameter), message(if any).
 
 ######  Parameter Data : 
