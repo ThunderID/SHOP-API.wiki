@@ -199,13 +199,3 @@
 	array:1 [▼
 	  "code" => "xxx"
 	]
-
-# CLUSTER DELETE
-
-######  Route : 
-> (base_url)/cluster/delete/{id}
-
-######  Description : 
-1. Method  => DELETE
-2. Parameter => (check below)
-3. Response => status, data(detail), message(if any).
